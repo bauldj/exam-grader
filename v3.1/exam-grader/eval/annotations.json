@@ -1,0 +1,81 @@
+{
+  "_comment": "评测集标注总表。以下 S01 为格式示例（脱敏、虚构数据），请复制此结构填入真实已批卷。字段名不得修改。",
+  "version": "v3-eval-0.1",
+  "created": "2026-11-26",
+  "cases": [
+    {
+      "case_id": "S01",
+      "pages": [
+        "golden/S01_p1.png"
+      ],
+      "source": "教师已批卷（脱敏）",
+      "questions": [
+        {
+          "no": 1,
+          "sub": null,
+          "type": "choice",
+          "transcript": "A",
+          "latex": null,
+          "score": 3,
+          "max_score": 3,
+          "box": [560, 188, 760, 232],
+          "blank": false,
+          "writing_quality": "neat",
+          "notes": ""
+        },
+        {
+          "no": 14,
+          "sub": null,
+          "type": "frac",
+          "transcript": "3√10/4",
+          "latex": "\\frac{3\\sqrt{10}}{4}",
+          "score": 0,
+          "max_score": 3,
+          "box": [420, 1240, 760, 1330],
+          "blank": false,
+          "writing_quality": "messy",
+          "notes": "易混字形；标准答案 5π/4，学生答案数学上不等价"
+        },
+        {
+          "no": 17,
+          "sub": 3,
+          "type": "work",
+          "transcript": "设 AB=x, 则 x(20-x)=96, 解得 x=8 或 12, 取 x=8",
+          "latex": null,
+          "score": 6,
+          "max_score": 8,
+          "box": [960, 2450, 1800, 2760],
+          "blank": false,
+          "writing_quality": "normal",
+          "notes": "cross_column；作答写在右栏下方，超出印刷答题区"
+        },
+        {
+          "no": 18,
+          "sub": 2,
+          "type": "proof",
+          "transcript": "",
+          "latex": null,
+          "score": 0,
+          "max_score": 4,
+          "box": [960, 3200, 1800, 3500],
+          "blank": true,
+          "writing_quality": "normal",
+          "notes": "确实未作答"
+        },
+        {
+          "no": 19,
+          "sub": null,
+          "type": "fill",
+          "transcript": "第一答案：3；第二答案：5",
+          "latex": null,
+          "score": 0,
+          "max_score": 2,
+          "box": [420, 3600, 760, 3680],
+          "blank": false,
+          "writing_quality": "crossed",
+          "notes": "multiple_answers；未取舍，按多答规则不得分"
+        }
+      ]
+    }
+  ]
+}
